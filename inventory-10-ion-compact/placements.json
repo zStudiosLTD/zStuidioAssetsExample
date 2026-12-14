@@ -1,0 +1,4366 @@
+{
+  "resolution": {
+    "x": 1136,
+    "y": 640
+  },
+  "animTracks": {},
+  "stage": {
+    "children": [
+      {
+        "type": "asset",
+        "editorOnly": false,
+        "name": "PanelInventory",
+        "template": true,
+        "guide": false,
+        "instanceName": "panelInventory",
+        "filters": {},
+        "portrait": {
+          "x": 20,
+          "y": 40,
+          "rotation": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "alpha": 1,
+          "pivotX": 0,
+          "pivotY": 0,
+          "visible": true,
+          "isAnchored": false,
+          "anchorLocalPercentage": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "landscape": {
+          "x": 248,
+          "y": 70,
+          "rotation": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "alpha": 1,
+          "pivotX": 0,
+          "pivotY": 0,
+          "visible": true,
+          "isAnchored": false,
+          "anchorLocalPercentage": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "playOnStart": true,
+        "usedInCode": true
+      }
+    ],
+    "type": "Container",
+    "name": "stage"
+  },
+  "templates": {
+    "PanelInventory": {
+      "children": [
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "PanelBg",
+          "template": true,
+          "guide": false,
+          "instanceName": "panelBg",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "TitleBar",
+          "template": true,
+          "guide": false,
+          "instanceName": "titleBar",
+          "filters": {},
+          "portrait": {
+            "x": 24,
+            "y": 24,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 24,
+            "y": 24,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "TxtTitle",
+          "template": true,
+          "guide": false,
+          "instanceName": "txtTitle",
+          "filters": {},
+          "portrait": {
+            "x": 300,
+            "y": 54,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 320,
+            "y": 54,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "scrollBar",
+          "editorOnly": false,
+          "name": "ScrollViewScroll",
+          "template": true,
+          "guide": false,
+          "instanceName": "scrollView",
+          "filters": {},
+          "portrait": {
+            "x": 25,
+            "y": 100,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 32,
+            "y": 100,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "DetailBar",
+          "template": true,
+          "guide": false,
+          "instanceName": "detailBar",
+          "filters": {},
+          "portrait": {
+            "x": 24,
+            "y": 960,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 32,
+            "y": 428,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "TxtDetail",
+          "template": true,
+          "guide": false,
+          "instanceName": "txtDetail",
+          "filters": {},
+          "portrait": {
+            "x": 214,
+            "y": 988,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 232,
+            "y": 456,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "portrait": {
+            "x": 418,
+            "y": 963,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 448,
+            "y": 428,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "type": "btn",
+          "name": "BtnDrop",
+          "guide": false,
+          "template": true,
+          "instanceName": "btnDrop",
+          "editorOnly": false,
+          "filters": {},
+          "playOnStart": true,
+          "usedInCode": true
+        }
+      ],
+      "type": "asset",
+      "name": "PanelInventory"
+    },
+    "PanelBg": {
+      "children": [
+        {
+          "type": "9slice",
+          "name": "PanelBg_9S",
+          "width": 640,
+          "height": 500,
+          "pivotX": 0,
+          "pivotY": 0,
+          "origWidth": 208,
+          "origHeight": 208,
+          "x": 0,
+          "y": 0,
+          "filePath": "images/panel-inset.png",
+          "filters": {},
+          "left": 40,
+          "right": 40,
+          "top": 40,
+          "bottom": 40,
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 600,
+            "height": 1056
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 640,
+            "height": 500
+          }
+        }
+      ],
+      "type": "asset",
+      "name": "PanelBg"
+    },
+    "TitleBar": {
+      "children": [
+        {
+          "type": "9slice",
+          "name": "TitleBar_9S",
+          "width": 592,
+          "height": 60,
+          "pivotX": 0,
+          "pivotY": 0,
+          "origWidth": 416,
+          "origHeight": 84,
+          "x": 0,
+          "y": 0,
+          "filePath": "images/panel-header.png",
+          "filters": {},
+          "left": 18,
+          "right": 18,
+          "top": 18,
+          "bottom": 18,
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 552,
+            "height": 60
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 592,
+            "height": 60
+          }
+        }
+      ],
+      "type": "asset",
+      "name": "TitleBar"
+    },
+    "TxtTitle": {
+      "children": [
+        {
+          "text": "STORAGE",
+          "type": "textField",
+          "name": "label",
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "width": 119,
+          "height": 28,
+          "alpha": 1,
+          "size": 24,
+          "align": "center",
+          "fontName": "Arial",
+          "z": 1,
+          "stroke": "#000000",
+          "strokeThickness": 0,
+          "wordWrap": false,
+          "wordWrapWidth": 100,
+          "breakWords": false,
+          "leading": 0,
+          "letterSpacing": 0,
+          "padding": 0,
+          "textAnchorX": 0.5,
+          "textAnchorY": 0.5,
+          "lineHeight": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "lineJoin": "round",
+          "fontWeight": "bold",
+          "dropShadow": false,
+          "dropShadowAngle": 0.5235987755982988,
+          "dropShadowBlur": 0,
+          "dropShadowColor": "#000000",
+          "dropShadowDistance": 5,
+          "fillType": "solid",
+          "filters": {},
+          "color": "#7fe3ff"
+        }
+      ],
+      "type": "asset",
+      "name": "TxtTitle"
+    },
+    "ScrollViewScroll": {
+      "children": [
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ScrollViewScrollContent",
+          "template": true,
+          "guide": false,
+          "instanceName": "scrollContent",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "mask": "editorMask",
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ScrollViewScrollBarTemplateInner",
+          "template": true,
+          "guide": false,
+          "instanceName": "scrollBar",
+          "filters": {},
+          "portrait": {
+            "x": 534,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 552,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ScrollViewScrollBeed",
+          "template": true,
+          "guide": false,
+          "instanceName": "beed",
+          "filters": {},
+          "portrait": {
+            "x": 527,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 545,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": true,
+          "name": "EditorMask",
+          "template": true,
+          "guide": true,
+          "instanceName": "editorMask",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 66.5,
+            "scaleY": 105.25,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 68.75,
+            "scaleY": 39.25,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        }
+      ],
+      "type": "scrollBar",
+      "name": "ScrollViewScroll"
+    },
+    "ScrollViewScrollContent": {
+      "children": [
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "SlotGrid",
+          "template": true,
+          "guide": false,
+          "instanceName": "slotGrid",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "SlotHighlight",
+          "template": true,
+          "guide": false,
+          "instanceName": "slotHighlight",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 156,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Items",
+          "template": true,
+          "guide": false,
+          "instanceName": "items",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        }
+      ],
+      "type": "asset",
+      "name": "ScrollViewScrollContent"
+    },
+    "SlotGrid": {
+      "children": [
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot01",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot02",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 78,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot03",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 156,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot04",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 234,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot05",
+          "filters": {},
+          "portrait": {
+            "x": 424,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 312,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot06",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 106,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 390,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot07",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 106,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 468,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot08",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 106,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 80,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot09",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 106,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 78,
+            "y": 80,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot10",
+          "filters": {},
+          "portrait": {
+            "x": 424,
+            "y": 106,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 156,
+            "y": 80,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot11",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 212,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 234,
+            "y": 80,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot12",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 212,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 312,
+            "y": 80,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot13",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 212,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 390,
+            "y": 80,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot14",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 212,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 468,
+            "y": 80,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot15",
+          "filters": {},
+          "portrait": {
+            "x": 424,
+            "y": 212,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 160,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot16",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 318,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 78,
+            "y": 160,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot17",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 318,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 156,
+            "y": 160,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot18",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 318,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 234,
+            "y": 160,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot19",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 318,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 312,
+            "y": 160,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot20",
+          "filters": {},
+          "portrait": {
+            "x": 424,
+            "y": 318,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 390,
+            "y": 160,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot21",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 424,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 468,
+            "y": 160,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot22",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 424,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 240,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot23",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 424,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 78,
+            "y": 240,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot24",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 424,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 156,
+            "y": 240,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot25",
+          "filters": {},
+          "portrait": {
+            "x": 424,
+            "y": 424,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 234,
+            "y": 240,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot26",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 530,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 312,
+            "y": 240,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot27",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 530,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 390,
+            "y": 240,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot28",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 530,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 468,
+            "y": 240,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot29",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 530,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 320,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot30",
+          "filters": {},
+          "portrait": {
+            "x": 424,
+            "y": 530,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 78,
+            "y": 320,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot31",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 636,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 156,
+            "y": 320,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot32",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 636,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 234,
+            "y": 320,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot33",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 636,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 312,
+            "y": 320,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot34",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 636,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 390,
+            "y": 320,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot35",
+          "filters": {},
+          "portrait": {
+            "x": 424,
+            "y": 636,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 468,
+            "y": 320,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot36",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 742,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 400,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot37",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 742,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 78,
+            "y": 400,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot38",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 742,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 156,
+            "y": 400,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot39",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 742,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 234,
+            "y": 400,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot40",
+          "filters": {},
+          "portrait": {
+            "x": 424,
+            "y": 742,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 312,
+            "y": 400,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot41",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 848,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 390,
+            "y": 400,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot42",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 848,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 468,
+            "y": 400,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot43",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 848,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 0,
+            "y": 480,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot44",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 848,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 78,
+            "y": 480,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot45",
+          "filters": {},
+          "portrait": {
+            "x": 424,
+            "y": 848,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 156,
+            "y": 480,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot46",
+          "filters": {},
+          "portrait": {
+            "x": 0,
+            "y": 954,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 234,
+            "y": 480,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot47",
+          "filters": {},
+          "portrait": {
+            "x": 106,
+            "y": 954,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 312,
+            "y": 480,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot48",
+          "filters": {},
+          "portrait": {
+            "x": 212,
+            "y": 954,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 390,
+            "y": 480,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "Slot",
+          "template": true,
+          "guide": false,
+          "instanceName": "slot49",
+          "filters": {},
+          "portrait": {
+            "x": 318,
+            "y": 954,
+            "rotation": 0,
+            "scaleX": 1.19,
+            "scaleY": 1.19,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 468,
+            "y": 480,
+            "rotation": 0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        }
+      ],
+      "type": "asset",
+      "name": "SlotGrid"
+    },
+    "Slot": {
+      "children": [
+        {
+          "type": "img",
+          "name": "Slot_IMG",
+          "width": 84,
+          "height": 84,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/button-icon-default.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "Slot"
+    },
+    "SlotHighlight": {
+      "children": [
+        {
+          "type": "img",
+          "name": "SlotHighlight_IMG",
+          "width": 84,
+          "height": 84,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/button-icon-hover.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "SlotHighlight"
+    },
+    "Items": {
+      "children": [
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemBag",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemBag",
+          "filters": {},
+          "portrait": {
+            "x": 21,
+            "y": 21,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 16,
+            "y": 16,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemAxe",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemAxe",
+          "filters": {},
+          "portrait": {
+            "x": 127,
+            "y": 21,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 94,
+            "y": 16,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemBow",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemBow",
+          "filters": {},
+          "portrait": {
+            "x": 233,
+            "y": 21,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 172,
+            "y": 16,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemBoot",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemBoot",
+          "filters": {},
+          "portrait": {
+            "x": 339,
+            "y": 21,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 250,
+            "y": 16,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemArmour",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemArmour",
+          "filters": {},
+          "portrait": {
+            "x": 445,
+            "y": 21,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 328,
+            "y": 16,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemAmulet",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemAmulet",
+          "filters": {},
+          "portrait": {
+            "x": 21,
+            "y": 127,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 406,
+            "y": 16,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemApple",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemApple",
+          "filters": {},
+          "portrait": {
+            "x": 127,
+            "y": 127,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 484,
+            "y": 16,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemBomb",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemBomb",
+          "filters": {},
+          "portrait": {
+            "x": 233,
+            "y": 127,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 16,
+            "y": 96,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemBook",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemBook",
+          "filters": {},
+          "portrait": {
+            "x": 339,
+            "y": 127,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 94,
+            "y": 96,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemBread",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemBread",
+          "filters": {},
+          "portrait": {
+            "x": 445,
+            "y": 127,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 172,
+            "y": 96,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemArrow",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemArrow",
+          "filters": {},
+          "portrait": {
+            "x": 21,
+            "y": 233,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 250,
+            "y": 96,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "ItemBone",
+          "template": true,
+          "guide": false,
+          "instanceName": "itemBone",
+          "filters": {},
+          "portrait": {
+            "x": 127,
+            "y": 233,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 328,
+            "y": 96,
+            "rotation": 0,
+            "scaleX": 0.74,
+            "scaleY": 0.74,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        }
+      ],
+      "type": "asset",
+      "name": "Items"
+    },
+    "ItemBag": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemBag_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-bag.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemBag"
+    },
+    "ItemAxe": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemAxe_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-axe.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemAxe"
+    },
+    "ItemBow": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemBow_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-bow.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemBow"
+    },
+    "ItemBoot": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemBoot_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-boot.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemBoot"
+    },
+    "ItemArmour": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemArmour_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-armour.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemArmour"
+    },
+    "ItemAmulet": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemAmulet_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-amulet.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemAmulet"
+    },
+    "ItemApple": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemApple_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-apple.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemApple"
+    },
+    "ItemBomb": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemBomb_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-bomb.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemBomb"
+    },
+    "ItemBook": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemBook_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-book.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemBook"
+    },
+    "ItemBread": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemBread_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-bread.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemBread"
+    },
+    "ItemArrow": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemArrow_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-arrow.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemArrow"
+    },
+    "ItemBone": {
+      "children": [
+        {
+          "type": "img",
+          "name": "ItemBone_IMG",
+          "width": 56,
+          "height": 56,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/icon-bone.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "ItemBone"
+    },
+    "ScrollViewScrollBarTemplateInner": {
+      "children": [
+        {
+          "type": "9slice",
+          "name": "ScrollViewScrollBarTemplateInner_9S",
+          "width": 16,
+          "height": 314,
+          "pivotX": 0,
+          "pivotY": 0,
+          "origWidth": 16,
+          "origHeight": 384,
+          "x": 0,
+          "y": 0,
+          "filePath": "images/slider-vertical.png",
+          "filters": {},
+          "left": 3,
+          "right": 3,
+          "top": 3,
+          "bottom": 3,
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 16,
+            "height": 842
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 16,
+            "height": 314
+          }
+        }
+      ],
+      "type": "asset",
+      "name": "ScrollViewScrollBarTemplateInner"
+    },
+    "ScrollViewScrollBeed": {
+      "children": [
+        {
+          "type": "9slice",
+          "name": "ScrollViewScrollBeed_9S",
+          "width": 30,
+          "height": 30,
+          "pivotX": 0,
+          "pivotY": 0,
+          "origWidth": 40,
+          "origHeight": 40,
+          "x": 0,
+          "y": 0,
+          "filePath": "images/slider-knob-active.png",
+          "filters": {},
+          "left": 1,
+          "right": 1,
+          "top": 1,
+          "bottom": 1,
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 30,
+            "height": 30
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 30,
+            "height": 30
+          }
+        }
+      ],
+      "type": "asset",
+      "name": "ScrollViewScrollBeed"
+    },
+    "EditorMask": {
+      "children": [
+        {
+          "type": "img",
+          "name": "EditorMask_IMG",
+          "width": 8,
+          "height": 8,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/white.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "EditorMask"
+    },
+    "DetailBar": {
+      "children": [
+        {
+          "type": "9slice",
+          "name": "DetailBar_9S",
+          "width": 400,
+          "height": 56,
+          "pivotX": 0,
+          "pivotY": 0,
+          "origWidth": 416,
+          "origHeight": 84,
+          "x": 0,
+          "y": 0,
+          "filePath": "images/panel-header.png",
+          "filters": {},
+          "left": 18,
+          "right": 18,
+          "top": 18,
+          "bottom": 18,
+          "portrait": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 380,
+            "height": 56
+          },
+          "landscape": {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorType": "none",
+            "anchorPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            },
+            "width": 400,
+            "height": 56
+          }
+        }
+      ],
+      "type": "asset",
+      "name": "DetailBar"
+    },
+    "TxtDetail": {
+      "children": [
+        {
+          "text": "Hunter's Bow: +8 range",
+          "type": "textField",
+          "name": "label",
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "width": 168,
+          "height": 19,
+          "alpha": 1,
+          "size": 16,
+          "align": "center",
+          "fontName": "Arial",
+          "z": 1,
+          "stroke": "#000000",
+          "strokeThickness": 0,
+          "wordWrap": false,
+          "wordWrapWidth": 100,
+          "breakWords": false,
+          "leading": 0,
+          "letterSpacing": 0,
+          "padding": 0,
+          "textAnchorX": 0.5,
+          "textAnchorY": 0.5,
+          "lineHeight": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "lineJoin": "round",
+          "fontWeight": "normal",
+          "dropShadow": false,
+          "dropShadowAngle": 0.5235987755982988,
+          "dropShadowBlur": 0,
+          "dropShadowColor": "#000000",
+          "dropShadowDistance": 5,
+          "fillType": "solid",
+          "filters": {},
+          "color": "#dff6ff"
+        }
+      ],
+      "type": "asset",
+      "name": "TxtDetail"
+    },
+    "BtnDrop": {
+      "type": "btn",
+      "name": "BtnDrop",
+      "children": [
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "BtnDropDisabledState",
+          "template": true,
+          "guide": false,
+          "instanceName": "disabledState",
+          "filters": {},
+          "portrait": {
+            "x": 79,
+            "y": 25,
+            "rotation": 0,
+            "scaleX": 0.92,
+            "scaleY": 0.83,
+            "alpha": 1,
+            "pivotX": 86,
+            "pivotY": 30,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 79,
+            "y": 25,
+            "rotation": 0,
+            "scaleX": 0.92,
+            "scaleY": 0.83,
+            "alpha": 1,
+            "pivotX": 86,
+            "pivotY": 30,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "BtnDropOverState",
+          "template": true,
+          "guide": false,
+          "instanceName": "overState",
+          "filters": {},
+          "portrait": {
+            "x": 79,
+            "y": 25,
+            "rotation": 3.14,
+            "scaleX": 0.92,
+            "scaleY": 0.83,
+            "alpha": 1,
+            "pivotX": 86,
+            "pivotY": 30,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 79,
+            "y": 25,
+            "rotation": 3.14,
+            "scaleX": 0.92,
+            "scaleY": 0.83,
+            "alpha": 1,
+            "pivotX": 86,
+            "pivotY": 30,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "BtnDropDownState",
+          "template": true,
+          "guide": false,
+          "instanceName": "downState",
+          "filters": {},
+          "portrait": {
+            "x": 79,
+            "y": 25,
+            "rotation": 0,
+            "scaleX": 0.87,
+            "scaleY": 0.79,
+            "alpha": 1,
+            "pivotX": 86,
+            "pivotY": 30,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 79,
+            "y": 25,
+            "rotation": 0,
+            "scaleX": 0.87,
+            "scaleY": 0.79,
+            "alpha": 1,
+            "pivotX": 86,
+            "pivotY": 30,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "BtnDropUpState",
+          "template": true,
+          "guide": false,
+          "instanceName": "upState",
+          "filters": {},
+          "portrait": {
+            "x": 79,
+            "y": 25,
+            "rotation": 0,
+            "scaleX": 0.92,
+            "scaleY": 0.83,
+            "alpha": 1,
+            "pivotX": 86,
+            "pivotY": 30,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 79,
+            "y": 25,
+            "rotation": 0,
+            "scaleX": 0.92,
+            "scaleY": 0.83,
+            "alpha": 1,
+            "pivotX": 86,
+            "pivotY": 30,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        },
+        {
+          "type": "asset",
+          "editorOnly": false,
+          "name": "BtnDropText",
+          "template": true,
+          "guide": false,
+          "instanceName": "labelContainer",
+          "filters": {},
+          "portrait": {
+            "x": 79,
+            "y": 25,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "landscape": {
+            "x": 79,
+            "y": 25,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "alpha": 1,
+            "pivotX": 0,
+            "pivotY": 0,
+            "visible": true,
+            "isAnchored": false,
+            "anchorLocalPercentage": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "playOnStart": true,
+          "usedInCode": true
+        }
+      ]
+    },
+    "BtnDropDisabledState": {
+      "children": [
+        {
+          "type": "img",
+          "name": "BtnDropDisabledState_IMG",
+          "width": 172,
+          "height": 60,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/button-small-disabled.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "BtnDropDisabledState"
+    },
+    "BtnDropOverState": {
+      "children": [
+        {
+          "type": "img",
+          "name": "BtnDropOverState_IMG",
+          "width": 172,
+          "height": 60,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/button-small-hover.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "BtnDropOverState"
+    },
+    "BtnDropDownState": {
+      "children": [
+        {
+          "type": "img",
+          "name": "BtnDropDownState_IMG",
+          "width": 172,
+          "height": 60,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/button-small-pressed.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "BtnDropDownState"
+    },
+    "BtnDropUpState": {
+      "children": [
+        {
+          "type": "img",
+          "name": "BtnDropUpState_IMG",
+          "width": 172,
+          "height": 60,
+          "x": 0,
+          "y": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "filePath": "images/button-small-default.png",
+          "filters": {}
+        }
+      ],
+      "type": "asset",
+      "name": "BtnDropUpState"
+    },
+    "BtnDropText": {
+      "children": [
+        {
+          "text": "DROP",
+          "type": "textField",
+          "name": "label",
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "width": 66.92,
+          "height": 28.92,
+          "alpha": 1,
+          "size": 22,
+          "align": "center",
+          "fontName": "Arial",
+          "z": 1,
+          "stroke": "#000000",
+          "strokeThickness": 0,
+          "wordWrap": false,
+          "wordWrapWidth": 100,
+          "breakWords": false,
+          "leading": 2.9,
+          "letterSpacing": 1.07,
+          "padding": 2.04,
+          "textAnchorX": 0.5,
+          "textAnchorY": 0.5,
+          "lineHeight": 0,
+          "pivotX": 0,
+          "pivotY": 0,
+          "lineJoin": "round",
+          "fontWeight": "bold",
+          "dropShadow": false,
+          "dropShadowAngle": 0.5235987755982988,
+          "dropShadowBlur": 0,
+          "dropShadowColor": "#000000",
+          "dropShadowDistance": 5,
+          "fillType": "solid",
+          "filters": {},
+          "color": "#dff6ff"
+        }
+      ],
+      "type": "asset",
+      "name": "BtnDropText"
+    }
+  },
+  "fonts": [],
+  "fps": 60,
+  "cuePoints": {},
+  "atlas": false,
+  "stageColor": 1053721,
+  "exportFormat": "png",
+  "hasValidation": false
+}
